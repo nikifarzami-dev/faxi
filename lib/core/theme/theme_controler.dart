@@ -24,7 +24,7 @@ class ThemeControler extends ChangeNotifier {
     final initialMode = switch (savedTheme) {
       'light' => ThemeMode.light,
       'dark' => ThemeMode.dark,
-      _ => ThemeMode.dark,
+      _ => ThemeMode.light,
     };
 
     return ThemeControler._(prefernces: prefernces, initialMode: initialMode);

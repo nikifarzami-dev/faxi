@@ -2,8 +2,8 @@ import 'package:material_ui/material_ui.dart';
 
 abstract final class AppColor {
   // Brand color
-  static const Color primary = Color(0xFFFFC107);
-  static const Color primaryDark = Color(0xFFE5A900);
+  static const Color primary = Color.fromARGB(255, 76,42,178);
+  static const Color primaryDark = Color.fromARGB(255, 64, 33, 158);
   static const Color secondary = Color(0xFF8B5CF6);
   //Light Theme
   static const Color lightBackground = Color(0xFFF8F9FC);

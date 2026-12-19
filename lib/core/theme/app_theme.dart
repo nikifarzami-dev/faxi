@@ -19,7 +19,7 @@ abstract final class AppTheme {
       appBarTheme: const AppBarTheme(
         backgroundColor: AppColor.lightBackground,
         foregroundColor: AppColor.lightText,
-        elevation: 14,
+        elevation:0,
         centerTitle: true,
       ),
       cardColor: AppColor.lightSurface,
@@ -39,7 +39,7 @@ abstract final class AppTheme {
           color: AppColor.lightText,
         ),
         headlineMedium: TextStyle(
-          fontSize: 28,
+          fontSize: 26,
           fontWeight: FontWeight.bold,
           color: AppColor.lightText,
         ),
@@ -66,7 +66,7 @@ abstract final class AppTheme {
       elevatedButtonTheme: ElevatedButtonThemeData(
         style: ElevatedButton.styleFrom(
           backgroundColor: AppColor.primary,
-          foregroundColor: Colors.black,
+          foregroundColor: Colors.white,
           minimumSize: const Size.fromHeight(54),
           elevation: 0,
           shape: RoundedRectangleBorder(
@@ -115,7 +115,7 @@ abstract final class AppTheme {
           color: AppColor.darkText,
         ),
         headlineMedium: TextStyle(
-          fontSize: 28,
+          fontSize: 26,
           fontWeight: FontWeight.bold,
           color: AppColor.darkText,
         ),
@@ -142,7 +142,7 @@ abstract final class AppTheme {
       elevatedButtonTheme: ElevatedButtonThemeData(
         style: ElevatedButton.styleFrom(
           backgroundColor: AppColor.primary,
-          foregroundColor: Colors.black,
+          foregroundColor: Colors.white,
           minimumSize: const Size.fromHeight(54),
           elevation: 0,
           shape: RoundedRectangleBorder(
