@@ -63,7 +63,9 @@ class _LoginState extends State<Login> {
                   onPressed: () {
                     Navigator.push(
                       context,
-                      MaterialPageRoute(builder: (context) => Verify()),
+                      MaterialPageRoute(builder: (context) => Verify(
+                        phoneNumber: controller.value.international,
+                      )),
                     );
                   },
                   child: Row(

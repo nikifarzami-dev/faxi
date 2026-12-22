@@ -5,7 +5,9 @@ import 'package:otp_resend_timer/otp_resend_timer.dart' ;
 // import 'package:otp_resend_timer/otp_resend_timer.dart';
 
 class Verify extends StatefulWidget {
-  const new({super.key});
+  final String phoneNumber;
+
+  const new({super.key, required this.phoneNumber});
 
   @override
   State<Verify> createState() => _VerifyState();
@@ -26,7 +28,7 @@ class _VerifyState extends State<Verify> {
               children: [
                 Icon(Icons.security_outlined, size: 100,color:const Color.fromARGB(255, 241, 186, 3),),
                 Text("کد تایید",style:Theme.of(context).textTheme.headlineLarge),
-                Text('کد ارسال شده به شماره +989183780796 وارد کنید',style:Theme.of(context).textTheme.bodyLarge),
+                Text('کد ارسال شده به شماره ${widget.phoneNumber} وارد کنید',style:Theme.of(context).textTheme.bodyLarge),
                 OtpVerificationField(
                   length: 6,
                   // Renders 123 - 456
